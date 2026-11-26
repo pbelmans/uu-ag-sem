@@ -28,13 +28,24 @@ talks:
       in many cases in terms of modular functions and uncovers remarkable
       symmetries.
   - date: 2026-12-03
-    speaker: "Raphael Douglas Giles"
+    speaker: "Noah Arbesfeld"
     affiliation: "Utrecht University"
+    title: "Crossed instantons in algebraic geometry"
+    abstract: >-
+      In a series of papers, Nekrasov introduces moduli spaces of "crossed instantons,"
+      certain quiver representations modelling instantons on unions of 2-planes in 4-space.
+      The geometry of these spaces encodes identities for moduli of sheaves on smooth surfaces
+      and produces deformations of characters of quantum affine algebras.
+
+      I'll present joint work with Martijn Kool and Woonam Lim,
+      in which we study Nekrasov’s moduli spaces from the perspective of algebraic geometry.
+      In particular, we explain how to define virtual invariants using a sheaf-counting theory developed for Calabi-Yau 4-folds.
+      We also formulate a conjectural description of crossed instantons as framed sheaves on a projective 4-fold.
   - date: 2026-12-10
     speaker: "Audrey Antoine"
     affiliation: "Utrecht University"
   - date: "2026-12-17"
-    speaker: "Noah Arbesfeld"
+    speaker: "Raphael Douglas Giles"
     affiliation: "Utrecht University"
   - date: "2027-01-07"
     speaker: "to be determined"
