@@ -44,6 +44,16 @@ talks:
   - date: 2026-12-10
     speaker: "Audrey Antoine"
     affiliation: "Utrecht University"
+    title: "Manin’s conjecture: counting Campana curves on del Pezzo surfaces over function fields"
+    abstract: >-
+      In this talk I will start with a quick reminder on rational points, Campana points
+      and Manin’s conjecture over number fields before introducing their analogues
+      in the case of function fields: rational curves, Campana curves
+      and the Geometric Manin’s conjecture.
+      After this general introduction I will give an overview of my counting problem:
+      counting Campana curves on del Pezzo surfaces over function fields using the torsor method.
+      Finally, I will explain the mechanics of this problem and give intermediary results.
+      Being familiar with Cox rings is a great prerequisite to understand the problem and techniques.
   - date: "2026-12-17"
     speaker: "Raphael Douglas Giles"
     affiliation: "Utrecht University"
