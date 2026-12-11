@@ -57,6 +57,14 @@ talks:
   - date: "2026-12-17"
     speaker: "Raphael Douglas Giles"
     affiliation: "Utrecht University"
+    title: "Revisiting Hochster’s realisability theorems"
+    abstract: >-
+      Hochster’s well known 1969 paper Prime Ideal Structure in Commutative Rings establishes various results characterising the topological structure of different types of schemes and the morphisms between them.
+      Perhaps the most famous of these results is now known as Hochster’s theorem, which says that any spectral space is homeomorphic to the spectrum of a ring.
+      This result also comes with a natural relative version characterising topological nature of morphisms of affine schemes.
+      Hochster also claims to classify the underlying topological spaces of more general schemes in his theorem 9, but in this case does not give the natural relative companion lemma.
+      In the process of proving this relative lemma, we found Hochster’s argument for theorem 9 to be flawed in a nontrivial way.
+      Following some recent work of Schröer, we show that this argument can be repaired in a conceptually elegant way, and the repaired proof of this naturally allows us to show the associated relative lemma.
   - date: "2027-01-07"
     speaker: "to be determined"
   - date: "2027-01-14"
